@@ -1,0 +1,11 @@
+title: Steve's Tools
+description: How to use each tool on the Steve's Tools Revit ribbon
+remote_theme: just-the-docs/just-the-docs@v0.10.0
+plugins:
+  - jekyll-remote-theme
+color_scheme: dark
+search_enabled: true
+heading_anchors: true
+back_to_top: true
+exclude:
+  - README.md
