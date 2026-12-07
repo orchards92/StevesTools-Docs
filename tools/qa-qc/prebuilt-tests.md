@@ -46,6 +46,8 @@ more than the limit (360° by default).
 2. **Click a failed run** (box 2) to isolate it in your view. Each run is labelled with what is at
    each end, e.g. *Outlet Box Assembly ↔ open end*.
 
+   ![A failed run isolated in the view, with one bend selected]({{ '/images/qa-qc/prebuilt-bends-3.png' | relative_url }})
+
 3. **Read the Run Breakdown** that opens underneath (box 3). It lists the run bend by bend,
    with each bend's degrees and the running total. The total turns red at the bend that takes the run over the
    limit, so you can see where a pull point is needed.
