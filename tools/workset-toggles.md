@@ -39,8 +39,5 @@ Great for quickly showing or hiding coordination models, point clouds or linked 
 
 ## Good to know
 
-- **The first click on a new view may seem to do nothing.** Worksets in a new view start on
-  *Use Global Setting*, and the first click switches that to *Show*. If the workset was already
-  showing, click again to hide it.
 - **Views with a view template:** if the template controls workset visibility, the tool can't change it.
   It tells you which template is in charge, so you can edit the template or remove it from the view.
