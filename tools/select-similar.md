@@ -24,10 +24,6 @@ It matches on **eVolve_Description** unless you change it.
 4. **When you're done, click Finish** on the Options Bar (top left of Revit). The picked elements stay
    selected.
 
-**If you already had elements selected** when you clicked Select Similar, it skips step 2 and matches
-their values instead (any of them, if you selected several). Those elements aren't kept in the final
-selection, so you'll need to pick them again with your window.
-
 Only elements in your own model can be picked, not ones in linked models. Matching ignores upper/lower case.
 
 ## Change the parameter (Shift-click)
