@@ -17,14 +17,16 @@ It matches on **eVolve_Description** unless you change it.
 
 ## How to use
 
-1. **Select an element you want more of**, e.g. one hanger. You can select several to match any of
-   their values.
-2. **Click Select Similar** on the *Filter & Select* panel.
-   If nothing was selected, Revit asks you to click a starting element first.
+1. **With nothing selected, click Select Similar** on the *Filter & Select* panel.
+2. **Click one element you want more of**, e.g. one hanger. This sets what to match.
 3. **Click or drag a window/crossing selection** over the area. Only elements with the same
-   value are picked up.
+   value are picked up. Include the element you clicked in step 2 if you want it selected too.
 4. **When you're done, click Finish** on the Options Bar (top left of Revit). The picked elements stay
    selected.
+
+**If you already had elements selected** when you clicked Select Similar, it skips step 2 and matches
+their values instead (any of them, if you selected several). Those elements aren't kept in the final
+selection, so you'll need to pick them again with your window.
 
 Only elements in your own model can be picked, not ones in linked models. Matching ignores upper/lower case.
 
