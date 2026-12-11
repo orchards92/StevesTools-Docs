@@ -27,6 +27,41 @@ Shows or hides a workset in the active view with one click.
 The setup is saved on your PC, once per project. It follows the central model, so it still works
 when you make a new local copy. Each person sets it up once on their own PC.
 
+## Adding the standard worksets to a project
+
+If a project doesn't have the standard HB worksets yet, the Configure window can create them for you.
+
+1. **Open Configure Worksets** (click the arrow under Configure Worksets and pick Configure Worksets).
+2. **Click Add Standard Worksets** at the bottom of the window, next to Open Config Folder.
+3. **Read the summary.** It lists the worksets that were created and the ones that were already in
+   the project.
+4. **The dropdowns update straight away.** Any button that didn't have a workset yet is matched to
+   its new workset automatically. Click **Save** to keep the setup.
+
+It adds any of these worksets that the project doesn't already have:
+
+| Workset | Visible in all views |
+|---|---|
+| Architectural Model | Yes |
+| Structural Model | Yes |
+| Assembly | Yes |
+| Coordination Model | No |
+| Point Cloud | No |
+| CAD Links | No |
+| MEP Models | No |
+| Design MEP | No |
+| HB_Review | Yes |
+
+- **Existing worksets aren't changed.** The tool ignores capital letters when it checks a name, so if
+  the project already has "cad links", it won't add "CAD Links".
+- **Your active workset stays the same.** The new worksets are added, but you keep working on
+  whichever workset was active before.
+- **HB_Review** is added to the project only. It doesn't have its own toggle button.
+- **The project must be workshared.** If it isn't, the tool says so and doesn't change anything. Turn
+  on worksharing yourself (Collaborate tab > Worksets), then click Add Standard Worksets again.
+- **Sync with Central** to share the new worksets with the rest of the team, just as when you add
+  worksets by hand.
+
 ## Everyday use
 
 **Click the arrow under Configure Worksets and pick a workset.** It switches between shown and hidden
